@@ -23,4 +23,4 @@ SimMusic 扩展允许您自由地在 SimMusic 主窗口执行代码以个性化�
 
 # 提交扩展
 
-请提交一个 [Issue](https://github.com/Simsv-Software/SimMusic2024/issues) 并附上插件的开源库地址和插件包下载地址（如果不包含在开源库的 Releases 中）。
+请提交一个 [Issue](https://github.com/Simsv-Software/SimMusic2024/issues) 并附上扩展的开源库地址和扩展包下载地址（如果不包含在开源库的 Releases 中）。请确保扩展源代码清晰可读，源代码经过混淆的扩展或闭源扩展将被直接关闭 Issue。
