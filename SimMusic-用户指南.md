@@ -33,7 +33,7 @@ SimMusic 是由「氢易软件 Simsv Software」开发的一款 Windows 端音�
 
 # 安装扩展
 
-- 访问 [https://github.com/Simsv-Software/SimMusic2024/wiki/SimMusic-扩展索引](SimMusic 扩展索引) 以查看当前可供下载的扩展。
+- 访问 [SimMusic 扩展索引](https://github.com/Simsv-Software/SimMusic2024/wiki/SimMusic-扩展索引) 以查看当前可供下载的扩展。
 - 选择您需要的扩展，点击「扩展下载」链接，访问扩展下载页面。
 - 下载扩展 `.zip` 格式的扩展包到本地，**无需将其解压**。
 - 打开 SimMusic >「扩展」页面，从「Windows 资源管理器」将扩展包直接拖入界面，按「确定」并重启应用以完成安装。
