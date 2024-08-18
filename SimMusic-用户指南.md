@@ -1,7 +1,6 @@
 # Hello World!
 
-你好，欢迎来到 SimMusic ~
-
+你好，欢迎来到 SimMusic ~<br>
 SimMusic 是由「氢易软件 Simsv Software」开发的一款 Windows 端音频播放器软件。
 
 
@@ -30,3 +29,10 @@ SimMusic 是由「氢易软件 Simsv Software」开发的一款 Windows 端音�
 将您解压时使用的目录移除，即可删除程序本体文件。
 
 如果您将不再使用此程序并希望删除其所有使用数据，请在「Windows 资源管理器」地址栏输入 `%APPDATA%/sim-music`，按回车确认，删除此目录中的所有文件即可。这将会删除您在程序中创建的所有歌单、其他设置数据及曲目索引数据。
+
+
+# 安装扩展
+
+> [!WARNING]
+> SimMusic 扩展拥有较高的运行权限。<br>
+> 如果您是普通用户，请**务必不要加载来源不明的扩展**，否则可能会使您受到攻击者的恶意攻击。<br>
