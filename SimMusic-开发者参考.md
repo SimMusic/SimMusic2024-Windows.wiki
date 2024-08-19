@@ -44,6 +44,26 @@ SimMusic 扩展允许您自由地在 SimMusic 主窗口执行代码以个性化�
 
 以下文档将详细说明扩展各模块的接入方法。
 
+### `config`
+
+**介绍**
+
+`config` 是 SimMusic 内置的轻量高效配置存储库，拥有 `getItem`、`setItem` 与 `listenChange` 方法，通常用于记录用户偏好配置。
+
+- **`defaultConfig`**<br>
+`defaultConfig` 是 SimMusic 主窗口中的全局变量，用于记录各配置项的默认值。如果在没有调用过 `setItem` 时调用了 `getItem` 方法，则会返回 `defaultConfig` 中对应键的值。`defaultConfig` 不会被存储，您需要在扩展每次载入时设置对应的值。使用示例：
+```javascript
+defaultConfig.extensionSettings = true;
+```
+
+- **`config.setItem(key, value)`**<br>
+在 `config` 库中写入项目。其中 `key` 只能是字符串类型，需在 SimMusic 整体具有唯一性，推荐在键名添加扩展包名前缀以避免冲突。
+
+- **`config.getItem(key)`**<br>
+从 `config` 库中读取项目。其中 `key` 只能是字符串类型。如果
+
+
+
 > 尚待补充。
 
 ## 扩展打包
