@@ -31,7 +31,7 @@ SimMusic 扩展允许您自由地在 SimMusic 主窗口执行代码以个性化�
 		"一个数组",
 		"其中包含所有扩展运行所需的 JavaScript 文件",
 		"均填写相对于根目录的路径，无需前置斜杠",
-		"例如 index.js"
+		"例如: index.js"
 	],
 	"packageId":"扩展包名，应具有唯一性，必填",
 	"version":"版本号，格式自定，必填"
@@ -73,4 +73,4 @@ defaultConfig.extensionSettings = true;
 
 # 提交扩展
 
-请提交一个 [Issue](https://github.com/Simsv-Software/SimMusic2024/issues) 并附上扩展的 Github 开源库地址和扩展包下载地址（如果不包含在开源库的 Releases 中）。请确保扩展源代码清晰可读，源代码经过混淆的扩展或闭源扩展将被直接关闭 Issue。
+请提交一个 [Issue](https://github.com/Simsv-Software/SimMusic2024/issues) 并附上扩展的 GitHub 开源库地址和扩展包下载地址（如果不包含在仓库的 Releases 中）。请确保扩展源代码清晰可读，若源代码经过混淆或闭源，您的请求将会被直接拒绝。
