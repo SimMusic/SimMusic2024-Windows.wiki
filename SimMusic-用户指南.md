@@ -6,9 +6,9 @@ SimMusic 是由「氢易软件 Simsv Software」开发的一款 Windows 端音�
 
 # 软件特色
 
-- **高颜值** 颜值即正义。
-- **插件化** 您可以自由地使用插件添加播放源、增删功能，甚至开发您自己的插件。
-- **易上手** 只是来听歌的？从 [Releases](https://github.com/Simsv-Software/SimMusic2024/releases/latest) 下载，立刻开始使用。
+- **高颜值**: 颜值即正义。
+- **插件化**: 您可以自由地使用插件添加播放源、增删功能，甚至开发您自己的插件。
+- **易上手**: 只是来听歌的？从 [Releases](https://github.com/Simsv-Software/SimMusic2024/releases/latest) 下载，立刻开始使用。
 
 
 # 下载与移除
