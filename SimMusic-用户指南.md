@@ -171,3 +171,12 @@ SimMusic 为第三方播放源适配扩展开发了曲目下载功能，若扩�
 
 > [!TIP]
 > 悄悄话：如果你恰好是 [Salt Player](https://moriafly.com/salt-player/) 的用户，SimMusic 的均衡器配置与其 [Salt Player OPEN](https://moriafly.xyz/HiMoriafly/docs/salt-player/OPEN) 的 `自定义参数均衡` 中的 `items` 配置相通，您可以在开通 Salt Player Pro 后，进入 `设置` > `Salt Player Pro` > `导入自定义参数均衡` 中查看当前配置，并在 SimMusic 与 Salt Player 间无缝迁移均衡器配置。
+
+
+# 趣闻
+
+#### 为什么仓库名叫 SimMusic2024？
+几年前氢软曾运营过一个音乐解析站，项目名也叫 SimMusic，不久后停运，为与其区别，故仓库名后追加 2024。
+
+#### 这到底是本地播放器还是在线播放器？
+翻看 Commit History 可以发现本来基于自己的需求是打算做纯本地的，奈何大家想要在线播放的呼声太高，连夜把本地播放支持独立为内置扩展，并上线扩展加载器以允许第三方开发者支持更多播放源。当然，如果您的需求只是本地播放，SimMusic 优秀的设计和体验仍是您的不二之选。
