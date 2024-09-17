@@ -9,6 +9,6 @@
 
 # 扩展索引
 
-- **SimMusic 网易云 NodeJS API 支持扩展**<br>
+- **网易云 NodeJS API 支持扩展**<br>
 开源仓库：[Simsv-Software/SimMusic-NCM-Ext](https://github.com/Simsv-Software/SimMusic-NCM-Ext)<br>
 扩展下载：[点击访问 >](https://github.com/Simsv-Software/SimMusic-NCM-Ext/releases/latest)<br>
