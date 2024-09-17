@@ -52,10 +52,13 @@ SimMusic 扩展允许您自由地在 SimMusic 主窗口执行代码以个性化�
 ```javascript
 defaultConfig.extensionSettings = true;
 ```
+
 - **`config.setItem(key, value)`**<br>
 在 `config` 库中写入项目。其中 `key` 只能是字符串类型，需在 SimMusic 整体具有唯一性，推荐在键名添加扩展包名前缀以避免冲突。
+
 - **`config.getItem(key)`**<br>
 从 `config` 库中读取项目。其中 `key` 只能是字符串类型。
+
 - **`config.listenChange(key, callback)`**<br>
 当**在主窗口**使用 `config.setItem(key)` 方法后，将会调用 `callback(newValue)` 函数进行回调。同一 `key` 只能注册一次 `listenChange`，多次注册以最后一次的回调为准。
 
@@ -63,6 +66,7 @@ defaultConfig.extensionSettings = true;
 ### `SettingsPage`
 **介绍**
 `SettingsPage` 是 SimMusic 设置页相关方法。您可以快速在设置页中增加配置项，以便用户进行设置。
+
 - **`SettingsPage.data`**<br>
 `SettingsPage.data` 是一个数组，存储了在设置页中渲染的所有条目。每个条目均为一个 Object，其具有如下属性：
 
