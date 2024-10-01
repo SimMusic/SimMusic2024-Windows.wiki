@@ -12,3 +12,7 @@
 - **网易云 NodeJS API 支持扩展**<br>
 开源仓库：[Simsv-Software/SimMusic-NCM-Ext](https://github.com/Simsv-Software/SimMusic-NCM-Ext)<br>
 扩展下载：[点击访问 >](https://github.com/Simsv-Software/SimMusic-NCM-Ext/releases/latest)<br>
+
+- **听歌识曲**<br>
+开源仓库：[Simsv-Software/SimMusic-Recognition-Ext](https://github.com/Simsv-Software/SimMusic-Recognition-Ext)<br>
+扩展下载：[点击访问 >](https://github.com/Simsv-Software/SimMusic-Recognition-Ext/releases/latest)<br>
