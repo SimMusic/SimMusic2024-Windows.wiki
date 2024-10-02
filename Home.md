@@ -1,1 +1,1 @@
-# [SimMusic 文档](https://docs.simsv.com/sim-music/user-guide.html)
+# [🔗 官方文档](https://docs.simsv.com/sim-music/user-guide.html)
